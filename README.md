@@ -6,7 +6,7 @@
 
 It uses [Nimble](https://www.nimbleway.com/)'s live web search to find restaurants and their menus. The region taxonomy comes from Chinese Cooking Demystified's [*63 Chinese Cuisines: the Complete Guide*](https://chinesecookingdemystified.substack.com/p/63-chinese-cuisines-the-complete).
 
-> **v0.1.0**: first release. The classifier, pipeline and map work end to end and pass 51 offline tests. Real-world accuracy so far is measured on a small hand-labeled NYC gold set. See [Limitations](#limitations).
+> **v0.0.9**: first release. The classifier, pipeline and map work end to end and pass 51 offline tests. Real-world accuracy so far is measured on a small hand-labeled NYC gold set. See [Limitations](#limitations).
 
 ## How it works
 
@@ -33,7 +33,7 @@ Python 3.11+.
 
 ```bash
 pip install -r requirements.txt        # core + all three LLM SDKs; drop the ones you won't use
-python test.py                          # 52 offline tests, no keys or network needed
+python test.py                          # 51 offline tests, no keys or network needed
 ```
 
 Keys (only the ones you use): everything goes into secrets.toml. An example file is provided (secrets-example.toml).

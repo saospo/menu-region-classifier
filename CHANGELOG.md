@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.0 (2026-10-28)
+## v0.0.9 (2026-10-28)
 
 First release.
 
@@ -10,6 +10,6 @@ First release.
 - **Nimble** (`nimble_client.py`, `discover.py`, `menus.py`): dish-driven restaurant discovery and menu fetching, cached on disk, with a hard live-call budget (`NIMBLE_BUDGET`) tracked across runs.
 - **Validation** (`validate.py`): self-label check (does the restaurant's own name agree?) and gold-set scoring.
 - **Pipeline** (`pipeline.py`) writes `data/results.json`; **map** (`build_map.py`) turns it into one static page.
-- 52 offline tests (`python test.py`), no keys or network needed.
+- 51 offline tests (`python test.py`), no keys or network needed.
 
 Known limits: tested on NYC only; English-only menus depend on the alias lists; PDF and image menus are skipped; Nimble doesn't document location-result fields, so addresses may need geocoding from other sources.

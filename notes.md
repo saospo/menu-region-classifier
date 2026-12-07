@@ -1,6 +1,6 @@
 # Notes / TODO
 
-Status as of v0.1.0. Done items stay here, checked, so the history is visible; open ideas are unchecked.
+Status as of v0.0.9. Done items stay here, checked, so the history is visible; open ideas are unchecked.
 
 ## Signals we're missing: script and romanization
 `match.py` throws these away right now. `text.norm()` converts traditional → simplified and lowercases everything before matching. Measure them on the **raw** menu text first (`menus.py` saves it unnormalized), then normalize.
